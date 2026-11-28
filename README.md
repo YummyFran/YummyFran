@@ -17,8 +17,9 @@ I am a passionate React developer with a keen eye for crafting beautiful and int
 
 Here are my top React projects I've worked on:
 
-1. [AlgoSphere](https://yummyfran.github.io/algosphere/#) - A social media platform intended for developers. Offers a various amount of courses and technilogical entertainments.
-2. [Shi](https://apps-dev-midterm-proj-nu.vercel.app) - A quick made simple e-commerce app.
+1. [AInvoker](https://app.ainvoker.dev) - Centralized AI access and management. AI gateway through HTTP API or the official SDK.
+2. [AlgoSphere](https://yummyfran.github.io/algosphere/#) - A social media platform intended for developers. Offers a various amount of courses and technilogical entertainments.
+3. [Shi](https://apps-dev-midterm-proj-nu.vercel.app) - A quick made simple e-commerce app.
    
 
 Feel free to explore my repositories for more React-powered projects!
